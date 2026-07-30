@@ -1,5 +1,10 @@
 # adk
 
+[![CI](https://github.com/jairjosafath/adk/actions/workflows/ci.yml/badge.svg)](https://github.com/jairjosafath/adk/actions/workflows/ci.yml)
+[![Go Reference](https://pkg.go.dev/badge/github.com/jairjosafath/adk.svg)](https://pkg.go.dev/github.com/jairjosafath/adk)
+[![Go Report Card](https://goreportcard.com/badge/github.com/jairjosafath/adk)](https://goreportcard.com/report/github.com/jairjosafath/adk)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 Community model implementations for [ADK Go](https://google.github.io/adk-docs/) (`google.golang.org/adk/v2`).
 
 ## models/ollama
@@ -37,7 +42,10 @@ The server address defaults to `$OLLAMA_HOST`, then `http://localhost:11434`; se
 
 `go test ./...` runs integration tests against a local Ollama server; they are skipped if no server is reachable. Set `OLLAMA_MODEL` to pick the model used (default `qwen3:1.7b`).
 
-
 ### Run the example
 
 `go run example/main.go web api webui`
+
+## License
+
+[MIT](LICENSE)
